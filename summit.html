@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eligibility Result</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="result-section">
+    <h1 id="eligibility-status"></h1>
+  </section>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const status = params.get('status');
+    const statusElem = document.getElementById('eligibility-status');
+    if (statusElem) {
+      if (status === 'eligible') {
+        statusElem.textContent = '✅Hello John, you are eligible to vote!';
+        statusElem.style.color = 'green';
+      } else if (status === 'not eligible') {
+        statusElem.textContent =  '❌Hello John,You are not eligible to Vote.';
+        statusElem.style.color = 'red';
+      } else {
+        statusElem.textContent = 'Status unknown.';
+        statusElem.style.color = 'gray';
+      }
+    }
+  </script>
+</body>
+</html>

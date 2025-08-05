@@ -1,0 +1,42 @@
+body{
+background-color: #f0f0f0;
+}
+.age-checker{
+  text-align: center;
+  margin-left: 100px;
+  margin-top: 100px;
+}
+.age-heading{
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+.form-data{
+  display: inline-block;
+  background-color: white;
+  padding: 60px;
+  border-radius: 10px;
+}
+.form-data label {
+  display: block;
+  margin-bottom: 10px;
+  margin-right: 300px;
+}
+.form-data input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.form-data button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  font-size: 16px;
+  margin-top: 20px;
+  border-radius: 5px;
+  border: none;
+}
